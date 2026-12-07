@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.vercel/
+.DS_Store
+# 本地开发时的点赞数据，线上用 Redis
+.data/

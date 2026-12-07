@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "soft-faces",
+    "name": "软萌小脸",
+    "description": "小白团子、栗子头和它们的表情包，一个文件夹一张小脸。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "lily",
+    "name": "百合",
+    "description": "粉色和黑白两种底色的百合花文件夹，安静又有点复古。",
+    "createdAt": "2026-11-26",
+    "preview": ["lily-01", "lily-07", "lily-02", "lily-08", "lily-03", "lily-09"]
+  },
+  {
+    "slug": "chrome",
+    "name": "铬银",
+    "description": "黑白银色的金属、玻璃和光影纹理，适合工作文件夹。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "autumn",
+    "name": "秋日毛绒",
+    "description": "毛绒、针织和灯芯绒质感的秋天文件夹，看着就暖和。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "texture",
+    "name": "质感",
+    "description": "毛毡、皮革、金缮、木纹，一个文件夹一种真实材质。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "doll-eyes",
+    "name": "大眼娃娃",
+    "description": "四个手绘娃娃的大眼睛，从文件夹里偷偷看你。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "polka",
+    "name": "彩色波点",
+    "description": "大小波点和跳色搭配，给文件夹添一点俏皮。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "solid",
+    "name": "柔和纯色",
+    "description": "十四种柔和纯色，简单搭配，也方便按颜色整理。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "pastel-check",
+    "name": "糖果格纹",
+    "description": "柔和的格纹、条纹与波点，像一盒糖果。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "character-faces",
+    "name": "可爱伙伴",
+    "description": "小熊、小兔和熟悉的小伙伴，把喜欢的表情放上桌面。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "buldak",
+    "name": "火鸡面",
+    "description": "奶油粉、经典黑、双倍辣、芝士黄和青柠紫，五种口味装进文件夹。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "pixel-girls",
+    "name": "像素女孩",
+    "description": "四个像素小女孩，搭配柔和底色和小波点。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "pastel-friends",
+    "name": "奶油小日常",
+    "description": "小熊表情、糖果条纹、小波点和四叶草，柔和配色的一整套。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "pink-dolls",
+    "name": "粉色玩偶",
+    "description": "六个粉色文件夹和六只小玩偶，把桌面变得软乎乎。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "food-folders",
+    "name": "美食时刻",
+    "description": "汉堡、薯条、炸鸡和包子，把喜欢的食物摆进文件夹。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "film-rolls",
+    "name": "胶卷记忆",
+    "description": "Kodak 与 Fujifilm 的经典胶卷，把照片和回忆收好。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "sylvanian",
+    "name": "森贝儿",
+    "description": "穿着小裙子、戴着小帽子的森贝儿宝宝，趴在粉色波点文件夹上。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "sanrio-3d",
+    "name": "立体三丽鸥",
+    "description": "Kitty、布丁狗、酷洛米和大耳狗，软软的立体小脸做成文件夹。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "summer-desserts",
+    "name": "夏日甜品",
+    "description": "刨冰、布丁、汽水和柠檬，半透明的夏天甜品文件夹。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "fluffy",
+    "name": "毛茸茸",
+    "description": "小鹿、豹纹、斑马和奶牛纹，摸起来软乎乎的毛绒文件夹。",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "slug": "puffy-jelly",
+    "name": "果冻气垫",
+    "description": "紫、黄、蓝、绿、粉五种亮色，鼓鼓的像充了气的果冻。",
+    "createdAt": "2026-11-26"
+  }
+]
